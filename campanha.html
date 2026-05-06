@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>MovCidade</title>
+
+<style>
+
+body {
+
+    margin: 0;
+
+    font-family: Arial;
+
+    background: #f5f7fa;
+
+}
+
+/* HEADER */
+
+header {
+
+    background: #0d47a1;
+
+    color: white;
+
+    padding: 30px;
+
+    position: relative;
+
+    text-align: center;
+
+}
+
+/* LOGO */
+
+.logo-topo {
+
+    position: absolute;
+
+    left: 20px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+}
+
+.logo-topo img {
+
+    width: 60px;
+
+}
+
+/* NAV */
+
+nav {
+
+    background: #1565c0;
+
+    padding: 10px;
+
+    text-align: center;
+
+}
+
+nav a {
+
+    color: white;
+
+    margin: 10px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+section {
+
+    padding: 40px;
+
+    max-width: 1000px;
+
+    margin: auto;
+
+}
+
+h2 {
+
+    color: #1565c0;
+
+    text-align: center;
+
+}
+
+/* GRID */
+
+.grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 25px;
+
+}
+
+/* CARDS */
+
+.card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+}
+
+.card h3 {
+
+    color: #0d47a1;
+
+}
+
+.card p {
+
+    text-align: justify;
+
+    line-height: 1.6;
+
+}
+
+/* DESTAQUE */
+
+.destaque {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: #0d47a1;
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+/* PROPOSTA */
+
+.proposta {
+
+    background: #e3f2fd;
+
+    padding: 25px;
+
+    border-left: 6px solid #1565c0;
+
+    border-radius: 10px;
+
+    line-height: 1.7;
+
+    text-align: justify;
+
+}
+
+/* FOOTER */
+
+footer {
+
+    background: #0d47a1;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+/* LOGO FOOTER */
+
+.logo-area {
+
+    margin-top: 20px;
+
+}
+
+.logo-area img {
+
+    max-width: 120px;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+
+
+<h1>Mobilidade Inteligente </h1>
+<p> A escolha de hoje, o futuro de amanhã</p>
+
+</header>
+
+<nav>
+<a href="#problemas">Problemas</a>
+<a href="#solucoes">Soluções</a>
+<a href="#proposta">Proposta</a>
+</nav>
+
+<section>
+<h2>Introdução</h2>
+
+<p>
+A mobilidade urbana refere-se às condições de deslocamento de pessoas e cargas
+dentro das cidades, sendo um elemento essencial para o funcionamento da sociedade
+contemporânea. No entanto, o crescimento desordenado dos centros urbanos,
+associado ao aumento da frota de veículos particulares, tem gerado uma série
+de desafios que comprometem a qualidade de vida da população.
+</p>
+
+<p>
+Entre os principais problemas enfrentados, destacam-se os congestionamentos,
+a poluição do ar, o aumento do tempo de deslocamento e os riscos constantes
+de acidentes. Esses fatores não apenas dificultam o cotidiano das pessoas,
+mas também contribuem para impactos ambientais e sociais significativos.
+</p>
+
+<p>
+Nesse contexto, torna-se fundamental repensar os modelos de mobilidade urbana,
+incentivando práticas mais sustentáveis e eficientes. A adoção de alternativas
+como o transporte público de qualidade, o uso de bicicletas e a valorização
+dos espaços para pedestres representa um passo importante para a construção
+de cidades mais organizadas, inclusivas e sustentáveis.
+</p>
+
+</section>
+
+<section id="problemas">
+<h2>Desafios das cidades</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🚗 Trânsito intenso</h3>
+<p>
+O aumento do número de veículos particulares resulta em congestionamentos
+frequentes, causando estresse, atrasos e prejuízos econômicos.
+</p>
+</div>
+
+<div class="card">
+<h3>🌫️ Poluição do ar</h3>
+<p>
+A emissão de gases poluentes pelos veículos contribui para problemas ambientais
+e doenças respiratórias, afetando diretamente a saúde da população.
+</p>
+</div>
+
+<div class="card">
+<h3>⏱️ Perda de tempo</h3>
+<p>
+O tempo gasto em deslocamentos longos reduz a produtividade e interfere na
+qualidade de vida das pessoas.
+</p>
+</div>
+
+<div class="card">
+<h3>⚠️ Acidentes</h3>
+<p>
+A falta de planejamento urbano e o excesso de veículos aumentam os riscos de acidentes.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="solucoes">
+<h2>Soluções</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🚍 Transporte público</h3>
+<p>
+A melhoria do transporte coletivo torna o deslocamento mais eficiente e reduz
+a dependência de veículos particulares.
+</p>
+</div>
+
+<div class="card">
+<h3>🚴 Bicicletas</h3>
+<p>
+A construção de ciclovias incentiva o uso de meios de transporte sustentáveis.
+</p>
+</div>
+
+<div class="card">
+<h3>🚶 Caminhada</h3>
+<p>
+Investir em calçadas seguras promove a mobilidade ativa e reduz o trânsito.
+</p>
+</div>
+
+<div class="card">
+<h3>🌱 Sustentabilidade</h3>
+<p>
+Práticas sustentáveis ajudam a preservar o meio ambiente e melhorar a vida urbana.
+</p>
+</div>
+
+</div>
+
+<p class="destaque">Menos trânsito, mais vida!</p>
+</section>
+
+<section id="proposta">
+<h2>Proposta de intervenção</h2>
+
+<div class="proposta">
+
+<p>
+Diante dos desafios apresentados, torna-se imprescindível a implementação de uma
+política pública eficaz voltada à mobilidade urbana sustentável. Nesse sentido,
+o <b>Governo Federal</b>, em parceria com os <b>governos estaduais e prefeituras</b>,
+deve atuar como principal agente responsável pela transformação desse cenário.
+</p>
+
+<p>
+Como ação inicial, é fundamental o investimento na <b>expansão e modernização do
+transporte público</b>, por meio da criação de novas linhas de ônibus, metrôs e trens,
+além da renovação da frota com veículos menos poluentes. Essa medida pode ser
+viabilizada por meio de parcerias público-privadas e pelo direcionamento de verbas
+específicas para infraestrutura urbana.
+</p>
+
+<p>
+Paralelamente, deve-se promover a <b>requalificação da infraestrutura urbana</b>,
+com a construção de ciclovias integradas, ampliação e manutenção de calçadas
+acessíveis e criação de espaços seguros para pedestres e ciclistas.
+</p>
+
+<p>
+Ademais, as <b>instituições de ensino e os meios de comunicação</b> devem desenvolver
+campanhas educativas, incentivando a população a reduzir o uso de veículos particulares.
+</p>
+
+<p>
+Como finalidade, espera-se a diminuição dos congestionamentos, a redução da
+poluição ambiental, a melhoria da qualidade de vida da população e a construção
+de cidades mais organizadas, inclusivas e sustentáveis.
+</p>
+
+</div>
+
+</section>
+
+<section>
+<p class="destaque">Qual cidade você escolhe para o futuro?</p>
+</section>
+
+<footer>
+<p>AV4 - Colégio Asas - Mobilidade Urbana</p>
+<p>
+Daniel Mota, Daniel Prado, Diogo Campos,<br>
+Enzo Brito, Gabriel Torres, Pedro Guilherme
+</p>
+
+<div class="logo-area">
+<img src="logo-asas.jpeg" alt="Logo do asas">
+</div>
+
+</footer>
+
+</body>
+</html>
